@@ -1,8 +1,8 @@
 const IMAGE_ASSETS = {
-  hero: "assets/images/konan-hero.jpg",
+  hero: "assets/images/hero-konan.svg",
   sunflower: "assets/images/spot-sunflower.svg",
   lakeMountain: "assets/images/spot-lake.svg",
-  swan: "assets/images/konan-swan.jpg"
+  swan: "assets/images/spot-swan.svg"
 };
 
 function hydrateImages() {
