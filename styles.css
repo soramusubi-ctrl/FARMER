@@ -4,7 +4,7 @@
   --line: #dbe4ee;
   --text: #2b3340;
   --muted: #5f6d7f;
-  --blue: #2176c7;
+  --blue: #1260a6;
   --blue-soft: #e8f2fc;
   --radius: 16px;
 }
@@ -25,6 +25,24 @@ body {
   background: var(--bg);
   line-height: 1.65;
 }
+
+a {
+  color: var(--blue);
+  text-underline-offset: 0.2em;
+}
+
+a[href^="tel:"] {
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+a:focus-visible, button:focus-visible {
+  outline: 3px solid #9b4900;
+  outline-offset: 3px;
+}
+
+.panel > :first-child { margin-top: 0; }
+.panel > :last-child { margin-bottom: 0; }
 
 .container {
   width: min(1240px, 94vw);
@@ -57,7 +75,7 @@ body {
 }
 
 .site-logo strong {
-  font-size: 1.8rem;
+  font-size: clamp(1.3rem, 2vw, 1.7rem);
   display: block;
   line-height: 1.1;
 }
@@ -74,14 +92,14 @@ body {
 .top-nav {
   display: flex;
   gap: 8px;
-  flex-wrap: wrap;
+  white-space: nowrap;
 }
 
 .top-nav a {
   text-decoration: none;
   color: #2f3b4f;
   font-weight: 700;
-  padding: 8px 12px;
+  padding: 8px 11px;
   border-radius: 999px;
 }
 
@@ -92,11 +110,14 @@ body {
 }
 
 .hero {
-  min-height: 68vh;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: clamp(32px, 3vw, 54px) max(5vw, (100vw - 1200px) / 2);
   margin-bottom: 24px;
   background:
-    linear-gradient(95deg, rgba(15, 66, 124, 0.45), rgba(53, 128, 194, 0.15)),
-    var(--hero-image, linear-gradient(90deg, #6db0e7, #89b6d7)) center/cover;
+    linear-gradient(95deg, rgba(15, 59, 110, 0.72), rgba(35, 102, 159, 0.1)),
+    url("assets/images/hero-konan.svg") center 46%/100% 188% #72b6ef;
   position: relative;
   border-bottom-left-radius: 120px 34px;
   border-bottom-right-radius: 120px 34px;
@@ -105,19 +126,18 @@ body {
 
 .hero-overlay {
   color: #fff;
-  padding: clamp(80px, 9vw, 130px) min(5vw, 70px);
   max-width: 760px;
   text-shadow: 0 4px 18px rgba(0, 0, 0, 0.4);
 }
 
 .hero-kicker {
-  font-size: clamp(2rem, 5vw, 4rem);
+  font-size: clamp(1.15rem, 2.2vw, 1.75rem);
   margin: 0 0 8px;
 }
 
 h1 {
   margin: 0;
-  font-size: clamp(3.2rem, 8vw, 6rem);
+  font-size: clamp(2.8rem, 5vw, 4.6rem);
   line-height: 1.05;
 }
 
@@ -126,13 +146,13 @@ h2 {
 }
 
 .hero-copy {
-  font-size: clamp(1.1rem, 2.2vw, 2rem);
+  margin: 16px 0 0;
+  font-size: clamp(1rem, 1.6vw, 1.3rem);
   max-width: 620px;
 }
 
 .hero-badge {
-  margin-top: 18px;
-  width: 140px;
+  width: clamp(86px, 9vw, 124px);
   aspect-ratio: 1;
   border-radius: 50%;
   border: 2px solid #ffffffb9;
@@ -140,7 +160,8 @@ h2 {
   place-items: center;
   text-align: center;
   font-weight: 700;
-  background: #20518099;
+  color: #fff;
+  background: #153f70c9;
 }
 
 .section {
@@ -170,45 +191,6 @@ h2 {
   font-size: 2rem;
 }
 
-.facts {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 10px;
-  margin-top: 16px;
-}
-
-.fact {
-  background: #f3f7fb;
-  border-radius: 12px;
-  padding: 12px;
-  text-align: center;
-  font-weight: 700;
-  color: #4e5f75;
-}
-
-.map-placeholder {
-  position: relative;
-  min-height: 330px;
-  border-radius: 14px;
-  border: 1px dashed #86aad0;
-  background: repeating-linear-gradient(
-    -45deg,
-    #eff6fd,
-    #eff6fd 12px,
-    #e5f0fb 12px,
-    #e5f0fb 24px
-  );
-  display: flex;
-  flex-direction: column;
-  justify-content: center;
-  align-items: center;
-  text-align: center;
-  gap: 6px;
-  color: #355372;
-  overflow: hidden;
-}
-
-
 .ghost-btn,
 .solid-btn {
   display: inline-block;
@@ -220,7 +202,7 @@ h2 {
 }
 
 .ghost-btn {
-  color: #266fb5;
+  color: var(--blue);
   border: 1px solid #a7c7e4;
   background: #eef5fc;
 }
@@ -259,15 +241,12 @@ h2 {
   border: 1px solid var(--line);
   border-radius: 14px;
   padding: 14px;
+  text-decoration: none;
+  font-weight: 700;
 }
 
-.category-card h3 {
-  margin: 0 0 8px;
-}
-
-.category-card p {
-  margin: 0;
-  color: var(--muted);
+.category-card:hover, .ghost-btn:hover {
+  background: #ddeeff;
 }
 
 .spot-card img {
@@ -278,15 +257,9 @@ h2 {
   margin-bottom: 8px;
 }
 
-.spot-card ul,
-.model-course ol,
-.news-list {
-  margin: 8px 0 0;
-}
-
 .beach-card dl {
   display: grid;
-  grid-template-columns: 120px 1fr;
+  grid-template-columns: 5em 1fr;
   gap: 6px 10px;
   margin: 0;
 }
@@ -307,13 +280,13 @@ h2 {
 .table-wrap table {
   width: 100%;
   border-collapse: collapse;
-  min-width: 700px;
+
 }
 
 .table-wrap th,
 .table-wrap td {
   border-bottom: 1px solid var(--line);
-  padding: 12px 10px;
+  padding: 10px;
   text-align: left;
 }
 
@@ -321,12 +294,188 @@ h2 {
   background: #f3f8ff;
 }
 
-.model-course {
+.section-heading,
+.winter-links,
+.contact {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+}
+
+.section-heading {
+  justify-content: space-between;
+  margin-bottom: 14px;
+}
+
+.section-heading h2, .closures h3, .winter-links a {
+  margin: 0;
+}
+
+.section-heading small, .location {
+  color: var(--muted);
+}
+
+.winter {
+  border-top: 4px solid var(--blue);
+  padding: clamp(16px, 2vw, 26px);
+}
+
+.winter h2, .model-course h3, .facility h3 {
+  color: #184e80;
+}
+
+.closures article, .advice, .driving {
+  padding: 14px 18px;
+  background: #edf5fd;
+  border-radius: 12px;
+}
+
+.closures h3 {
+  font-size: 1.1rem;
+}
+
+.closures p {
+  margin: 5px 0 0;
+}
+
+.period {
+  color: #8f390f;
+  font-size: clamp(1rem, 1.5vw, 1.25rem);
+  font-weight: 700;
+}
+
+.closures .sources {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 5px 16px;
+}
+
+.closures .sources, .location {
+  font-size: 0.9375rem;
   margin-top: 12px;
 }
 
-.news-list li + li {
-  margin-top: 8px;
+.winter-links {
+  margin-top: 18px;
+}
+
+.winter-links span {
+  margin-left: auto;
+}
+
+.solid-btn {
+  background: var(--blue);
+  color: white;
+}
+
+.solid-btn:hover {
+  background: #0b487e;
+}
+
+#season-picker:not([hidden]) {
+  display: flex;
+  gap: 6px;
+}
+
+#season-picker button {
+  border: 1px solid #a7c7e4;
+  background: white;
+  color: #184e80;
+  border-radius: 999px;
+  min-width: 64px;
+  min-height: 44px;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+#season-picker button[aria-pressed="true"] {
+  background: var(--blue);
+  color: white;
+  border-color: var(--blue);
+}
+
+.model-course { scroll-margin-top: 58px; }
+.period span, .facility strong { display: inline-block; }
+
+.model-course ol {
+  margin: 0;
+  padding: 0;
+}
+
+.model-course li {
+  display: grid;
+  grid-template-columns: 3em 1fr;
+  gap: 12px;
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+}
+
+.model-course li strong {
+  color: #184e80;
+  text-align: center;
+}
+
+.model-course:not([hidden]) + .model-course {
+  margin-top: 12px;
+}
+
+.facility {
+  display: flex;
+  flex-direction: column;
+}
+
+.facility h3, .facility p {
+  margin: 0 0 12px;
+}
+
+.facility .location {
+  margin-top: auto;
+}
+
+.contact {
+  border-top: 1px solid var(--line);
+  padding-top: 10px;
+  justify-content: space-between;
+}
+
+.contact a, .sources a {
+  display: inline-block;
+}
+
+.table-wrap {
+  padding: 6px;
+}
+
+.table-wrap tbody tr:last-child > * {
+  border: 0;
+}
+
+@media (max-width: 1140px) {
+  html {
+    scroll-padding-top: 132px;
+  }
+
+  .header-inner {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 4px;
+    padding: 10px 0 6px;
+  }
+
+  .site-logo strong {
+    font-size: 1.35rem;
+  }
+
+  .top-nav {
+    width: 100%;
+    overflow-x: auto;
+    gap: 2px;
+    font-size: 0.9375rem;
+  }
+
+  .winter-links span { margin-left: 0; }
 }
 
 @media (max-width: 1080px) {
@@ -339,22 +488,15 @@ h2 {
     grid-template-columns: repeat(2, 1fr);
   }
 
-  .facts {
-    grid-template-columns: 1fr;
+  .simple-grid, .spot-grid { grid-template-columns: 1fr; }
+  .spot-card img {
+    max-width: 35%;
+    float: left;
+    margin: 0 20px 8px 0;
   }
 }
 
-@media (max-width: 680px) {
-  .header-inner {
-    align-items: flex-start;
-    flex-direction: column;
-    padding: 10px 0;
-  }
-
-  .site-logo strong {
-    font-size: 1.35rem;
-  }
-
+@media (max-width: 760px) {
   .info-grid,
   .cards-2,
   .category-grid,
@@ -364,11 +506,62 @@ h2 {
     grid-template-columns: 1fr;
   }
 
-  .beach-card dl {
-    grid-template-columns: 1fr;
+  .hero {
+    background-size: cover;
+    padding: 24px 5vw;
+    margin-bottom: 16px;
   }
 
-  h1 {
-    font-size: 3rem;
+  .hero-badge { display: none; }
+
+  .hero-copy { margin-top: 10px; }
+
+  h1 { font-size: clamp(2rem, 10.5vw, 3rem); }
+  h2 { font-size: 1.25rem; }
+
+  .panel { padding: 16px; }
+  .winter { padding: 14px; }
+  .closures article, .advice { padding: 12px; }
+  .closures h3 { font-size: 1rem; }
+  .winter-links {
+    display: grid;
+    gap: 8px;
+    grid-template-columns: 1fr 1fr;
+    text-align: center;
   }
+  .winter-links > a { padding: 11px 3px; font-size: 0.9375rem; }
+  .winter-links > :nth-child(n+3) { grid-column: 1 / -1; }
+  .top-nav { justify-content: space-between; }
+  .top-nav a { padding: 9px 6px; }
+  .top-nav a:is([href="#top"], [href="#indoor"], [href="#konan-beaches"]) { display: none; }
+  .model-course { scroll-margin-top: 104px; }
+  .winter-links span { font-size: 0.9375rem; margin: 4px 0 0; }
+  .winter-links span a { display: inline-block; }
+  .winter .section-heading { gap: 0; }
+  .closures .sources { gap: 5px 12px; font-size: 0.875rem; }
+  .period { font-size: clamp(1rem, 4.3vw, 1.2rem); }
+  .hero-copy { text-wrap: balance; }
+  .spot-card img { float: none; max-width: 100%; margin: 0; }
+  #season-picker { width: 100%; }
+  #season-picker button { flex: 1; min-width: 0; }
+  .model-course li { grid-template-columns: 2em 1fr; }
+  .table-wrap { padding: 4px; }
+  .table-wrap table { font-size: 0.875rem; table-layout: fixed; }
+  .table-wrap th, .table-wrap td { padding: 10px 2px; text-align: center; }
+  .table-wrap th { word-break: keep-all; overflow-wrap: anywhere; }
+  .table-wrap th:first-child { width: 22%; }
+  .table-wrap thead th:nth-child(4) { width: 30%; }
+}
+
+@media (max-width: 425px) {
+  .top-nav a span { display: none; }
+  .top-nav a { font-size: 0.875rem; padding: 10px 4px; }
+}
+
+@media (max-width: 365px) {
+  .winter-links > a { font-size: 0.875rem; grid-column: 1 / -1; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
 }

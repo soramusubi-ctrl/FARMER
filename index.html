@@ -6,7 +6,7 @@
     <title>湖南町観光ガイド</title>
     <meta
       name="description"
-      content="猪苗代湖と磐梯山を望む、郡山市湖南町の実用観光ガイド。湖南七浜、トイレ・駐車場、映えスポット、泊まる・温泉、モデルコースを掲載。"
+      content="猪苗代湖と磐梯山を望む、郡山市湖南町の実用観光ガイド。布引高原の冬季閉鎖、湖南七浜のトイレと駐車場、白鳥やしぶき氷の見頃、日帰り温泉と季節別コースを紹介。"
     />
     <link rel="stylesheet" href="styles.css" />
   </head>
@@ -22,14 +22,12 @@
         </a>
         <nav class="top-nav" aria-label="主要ナビゲーション">
           <a class="is-active" href="#top">トップ</a>
-          <a href="#photo-spots">映えスポット</a>
-          <a href="#landmarks">観光名所</a>
-          <a href="#konan-beaches">湖南七浜</a>
-          <a href="#eat">食べる</a>
-          <a href="#shopping">買う</a>
+          <a href="#winter">冬の案内</a>
           <a href="#toilet-parking">トイレ・駐車場</a>
-          <a href="#events">季節の行事</a>
-          <a href="#stay-onsen">泊まる・温泉</a>
+          <a href="#courses"><span>モデル</span>コース</a>
+          <a href="#indoor">立ち寄り先</a>
+          <a href="#konan-beaches">湖南七浜</a>
+          <a href="#categories">観光案内</a>
         </nav>
       </div>
     </header>
@@ -40,188 +38,304 @@
           <p class="hero-kicker">湖の南へ。</p>
           <h1>湖南町ガイド</h1>
           <p class="hero-copy">猪苗代湖と磐梯山を望む、郡山市湖南町の観光案内</p>
-          <div class="hero-badge">ふくしま<br />郡山市<br />湖南町</div>
+        </div>
+        <div class="hero-badge">ふくしま<br />郡山市<br />湖南町</div>
+      </section>
+
+      <section id="winter" class="section container panel winter" aria-labelledby="winter-title">
+        <div class="section-heading">
+          <h2 id="winter-title"><span aria-hidden="true">❄</span> 冬の通行止め・施設閉鎖</h2>
+          <small>公式情報の確認日　<time datetime="2026-12-14">2026年12月14日</time></small>
+        </div>
+        <div class="cards-2 closures">
+          <article>
+            <h3>布引高原の入口は冬季通行止め</h3>
+            <p class="period" id="closure-period" data-review-after="202704"><span>2026年12月1日〜</span><span>2027年4月下旬予定</span></p>
+            <p>例年は12月1日〜4月27日。積雪で変わるため、春は再開通のお知らせを確認してから出発を。</p>
+            <p class="sources"><a href="https://konanmachi.com/「郡山布引風の高原」冬季閉鎖について-2/">2026年度の閉鎖告知</a> <a href="https://www.city.koriyama.lg.jp/soshiki/144/3084.html">郡山市の案内</a></p>
+          </article>
+          <article>
+            <h3>湖南七浜のトイレ・炊事場休止</h3>
+            <p class="period">11月〜4月下旬</p>
+            <p>浜に着く前にトイレを済ませましょう。駐車場の除雪状況は未確認です。路上駐車は避けてください。</p>
+            <p class="sources"><a href="https://www.kanko-koriyama.gr.jp/tourism/detail2-1-9.html">七浜の公式案内</a> <a href="#toilet-parking">冬のトイレと駐車場</a></p>
+          </article>
+        </div>
+        <div class="winter-links">
+          <a class="solid-btn" href="#winter-course">冬のモデルコース</a>
+          <a class="ghost-btn" href="#photo-spots">白鳥・しぶき氷</a>
+          <a class="ghost-btn" href="https://www.pref.fukushima.lg.jp/sec/41035c/dourokisei.html">福島県の道路規制・カメラ</a>
+          <span>郡山市湖南町観光協会　<a href="tel:0249832117">024-983-2117</a></span>
+        </div>
+      </section>
+
+      <section id="courses" class="section container" aria-labelledby="course-title">
+        <div class="section-heading">
+          <h2 id="course-title">🚗 季節別の日帰りモデルコース</h2>
+          <div id="season-picker" role="group" aria-label="旅行する季節" hidden>
+            <button type="button" aria-controls="spring-course">春</button>
+            <button type="button" aria-controls="summer-course">夏</button>
+            <button type="button" aria-controls="autumn-course">秋</button>
+            <button type="button" aria-controls="winter-course">冬</button>
+          </div>
+        </div>
+        <div id="itineraries" aria-live="polite">
+          <article class="panel model-course" id="winter-course">
+            <h3>冬｜古民家でひと休み、福良で温泉</h3>
+            <ol>
+              <li><strong>午前</strong><span><a href="#swan">青松浜で白鳥観察</a>。道路と駐車場の安全を確認できた日だけ。風が強い日や雪が深い日は湖畔を省きます。</span></li>
+              <li><strong>昼</strong><span>中野の<a href="#baikamo">農cafe baikamo</a>で昼食。冬は時間が変わるため、営業を確認してから向かいます。</span></li>
+              <li><strong>午後</strong><span><a href="#hall">湖南公民館</a>の窓口で猪苗代湖ゆかりのマンホールカードを。続いて<a href="#sunny">サニー・ランド湖南</a>で日帰り入浴。月曜や祝日などの休館日は入浴を省き、明るいうちに帰路へ。</span></li>
+            </ol>
+            <p class="advice">冬季閉鎖の布引高原は通りません。<a href="#toilet-parking">浜のトイレは冬季休止</a>。冬用タイヤを装着し、吹雪や視界不良の予報なら出発を見合わせましょう。</p>
+          </article>
+          <article class="panel model-course" id="spring-course">
+            <h3>春｜舟津公園で桜と磐梯山を一緒に</h3>
+            <ol>
+              <li><strong>午前</strong><span>見頃は例年5月上旬。<a href="#funatsu-park">舟津公園</a>で湖越しの山を背景に、桜の下を散策します。</span></li>
+              <li><strong>昼</strong><span>中野へ戻り、<a href="#baikamo">古民家カフェ</a>で旬の料理を。</span></li>
+              <li><strong>午後</strong><span><a href="#hall">湖南公民館</a>でご当地カードを受け取り、<a href="#sunny">福良の温泉</a>へ。</span></li>
+            </ol>
+            <p class="advice">4月下旬まで<a href="#winter">七浜のトイレ・炊事場は休止</a>です。雪が残る日は湖畔を省いて屋内で過ごしましょう。</p>
+          </article>
+          <article class="panel model-course" id="summer-course">
+            <h3>夏｜風車の下から猪苗代湖へ</h3>
+            <ol>
+              <li><strong>午前</strong><span><a href="#nunobiki">布引高原</a>で風車を眺めます。ひまわりは例年8月中旬〜9月上旬が目安。開花状況を確認してから出発を。</span></li>
+              <li><strong>昼</strong><span>高原から町へ下りて<a href="#eat">湖南町で昼食</a>。飲み物も補給します。</span></li>
+              <li><strong>午後</strong><span><a href="#funatsu">舟津浜</a>で湖を眺め、時間に余裕があれば<a href="#stay-onsen">磐梯熱海温泉</a>へ。</span></li>
+            </ol>
+            <p class="advice">高原へは開通時のみ。湖水浴は開設期間と遊泳区域を当日の案内で確認し、<a href="https://www.pref.fukushima.lg.jp/sec/41045a/inawashiroko-riyou.html">猪苗代湖の利用ルール</a>を守りましょう。</p>
+          </article>
+          <article class="panel model-course" id="autumn-course">
+            <h3>秋｜湖畔の松並木と高原の風車</h3>
+            <ol>
+              <li><strong>午前</strong><span><a href="#seishohama">青松浜</a>で松並木と湖を眺めます。風が強い日は木の下や水際を避け、<a href="#hall">湖南公民館</a>へ。</span></li>
+              <li><strong>昼</strong><span>町内で<a href="#eat">昼食</a>をとり、午後の天気と道路状況を確認します。</span></li>
+              <li><strong>午後</strong><span>開通中で見通しが良ければ<a href="#nunobiki">布引高原</a>へ。積雪や霧のときは<a href="#sunny">福良で日帰り入浴</a>に切り替えます。</span></li>
+            </ol>
+            <p class="advice">11月から<a href="#toilet-parking">七浜のトイレ・炊事場は使用不可</a>。高原は例年12月1日から通行止めで、積雪により時期が変わります。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container" id="indoor">
+        <h2>🏠 冬の立ち寄り先</h2>
+        <p class="section-note">出発前に営業日と駐車場の除雪状況を電話でご確認ください。台数は通常時の目安です。</p>
+        <div class="simple-grid">
+          <article class="panel facility" id="baikamo">
+            <h3>農cafe baikamo</h3>
+            <p>中野の古民家で、旬の野菜や果物を使った料理を。昼は通常<strong>11:00〜15:00</strong>。</p>
+            <p><strong>不定休。</strong>11月〜2月は営業時間が変わる場合があります。夜は予約制です。</p>
+            <p class="location">湖南町中野向町2747<br>店舗前4台は軽専用、横に2台</p>
+            <div class="contact"><a href="tel:05088884244">050-8888-4244</a><a href="https://baikamo.com/">店舗公式</a><a href="https://www.google.com/maps/search/?api=1&amp;query=農cafe+baikamo+郡山市湖南町中野向町2747">地図</a></div>
+          </article>
+          <article class="panel facility" id="hall">
+            <h3>湖南公民館</h3>
+            <p>猪苗代湖の水を守る下水道の<a href="https://www.city.koriyama.lg.jp/site/jougesuidou/5690.html">マンホールカード</a>を窓口で。配布は<strong>9:00〜17:15</strong>、一人1枚。在庫は要確認。</p>
+            <p>第3日曜、12月29日〜1月3日休館。1階に多目的トイレがあります。</p>
+            <p class="location">湖南町福良字家老9390-4<br>駐車場36台</p>
+            <div class="contact"><a href="tel:0249832543">024-983-2543</a><a href="https://www.city.koriyama.lg.jp/soshiki/185/3082.html">市の案内</a><a href="https://www.google.com/maps/search/?api=1&amp;query=湖南公民館+郡山市湖南町福良字家老9390-4">地図</a></div>
+          </article>
+          <article class="panel facility" id="sunny">
+            <h3>サニー・ランド湖南</h3>
+            <p>日帰り温泉は<strong>9:30〜19:00</strong>。最終受付は18:30です。</p>
+            <p>月曜・祝日、12月28日〜1月4日休館。月曜が祝日か振替休日なら火曜も休館です。</p>
+            <p class="location">湖南町福良字台畠8588<br>駐車場50台（隣の施設と共用）</p>
+            <div class="contact"><a href="tel:0249832277">024-983-2277</a><a href="https://www.city.koriyama.lg.jp/soshiki/66/2985.html">市の案内</a><a href="https://www.google.com/maps/search/?api=1&amp;query=サニー・ランド湖南+郡山市湖南町福良字台畠8588">地図</a></div>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container" id="toilet-parking">
+        <h2>🚻 トイレ・駐車場</h2>
+        <p class="section-note"><strong>11月〜4月下旬、湖南七浜のトイレ・炊事場は使えません。</strong>湖南町内で冬も24時間使える公衆トイレは確認できていません。</p>
+        <div class="cards-2">
+          <article class="panel">
+            <h3>町内で施設を利用する方</h3>
+            <p><a href="#hall">湖南公民館</a>は<a href="https://www.f-manabi.com/facility_detail.html?no=470">1階に多目的トイレ</a>があります。開館は通常9:00〜21:00。休館日やトイレだけの利用可否は <a href="tel:0249832543">024-983-2543</a> へご確認ください。</p>
+          </article>
+          <article class="panel">
+            <h3>猪苗代磐梯高原ICを経由する方</h3>
+            <p>北岸の<a href="https://www.town.inawashiro.fukushima.jp/soshiki/8/1390.html">道の駅猪苗代</a>はトイレが24時間利用できます。湖南町の外、猪苗代町にあります。南岸へ向かう前の休憩に。<a href="https://www.google.com/maps/search/?api=1&amp;query=福島県猪苗代町+道の駅猪苗代">地図を見る</a></p>
+          </article>
+        </div>
+        <h3>湖南七浜の設備一覧</h3>
+        <p class="section-note">台数は<a href="https://www.kanko-koriyama.gr.jp/tourism/detail2-1-9.html">郡山市観光協会の公表値</a>。冬の駐車・除雪状況、各浜の多目的トイレの有無は未確認です。郡山市湖南町観光協会（<a href="tel:0249832117">024-983-2117</a>）へ事前にご確認ください。</p>
+        <div class="table-wrap panel">
+          <table aria-label="湖南七浜の駐車台数とトイレの設置数">
+            <thead>
+              <tr><th scope="col">浜・公園</th><th scope="col">駐車場<wbr>（通常）</th><th scope="col">トイレ<wbr>設置数</th><th scope="col">冬のトイレ<br>11月〜<wbr>4月下旬</th></tr>
+            </thead>
+            <tbody>
+              <tr><th scope="row"><a href="#hamaji">浜路浜</a></th><td><a href="#parking-note">要確認※</a></td><td>記載なし</td><td>使用不可</td></tr>
+              <tr><th scope="row"><a href="#yokosawa">横沢浜</a></th><td>10台</td><td>2か所</td><td>使用不可</td></tr>
+              <tr><th scope="row"><a href="#tate">舘浜</a></th><td>300台</td><td>3か所</td><td>使用不可</td></tr>
+              <tr><th scope="row"><a href="#funatsu">舟津浜</a></th><td>140台</td><td>1か所</td><td>使用不可</td></tr>
+              <tr><th scope="row"><a href="#funatsu-park">舟津公園</a></th><td>130台</td><td>2か所</td><td>使用不可</td></tr>
+              <tr><th scope="row"><a href="#seishohama">青松浜</a></th><td>30台</td><td>1か所</td><td>使用不可</td></tr>
+              <tr><th scope="row"><a href="#akiyama">秋山浜</a></th><td>250台</td><td>1か所</td><td>使用不可</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <p id="parking-note" class="advice"><strong>※ 浜路浜の駐車場は要確認。</strong>郡山市観光協会の<a href="https://www.kanko-koriyama.gr.jp/tourism/detail2-1-9.html">七浜一覧</a>では「なし」、<a href="https://www.kanko-koriyama.gr.jp/tourism/detail2-1-499.html">しぶき氷の案内</a>では「あり」です。利用できる場所を郡山市湖南町観光協会（<a href="tel:0249832117">024-983-2117</a>）に確認できない場合は、車での訪問を見送りましょう。</p>
+      </section>
+
+      <section class="section container" id="photo-spots">
+        <h2>📷 湖と高原の撮影スポット</h2>
+        <div class="spot-grid">
+          <article class="panel spot-card" id="swan">
+            <img src="assets/images/spot-swan.svg" alt="湖に浮かぶ白鳥のイラスト" loading="lazy" />
+            <h3>青松浜の白鳥</h3>
+            <p><a href="https://blog.kanko-koriyama.gr.jp/event/winter.html">飛来の目安は10月下旬〜3月中旬</a>。双眼鏡や望遠レンズを使い、追いかけずに離れた場所から観察しましょう。</p>
+            <p><a href="https://www.pref.fukushima.lg.jp/sec/01210a/kenpokukenmin-torifuru.html">野鳥への餌やりは控え</a>、鳥やふんに触れないようにしましょう。<a href="#toilet-parking">冬の駐車・トイレ情報</a>もご確認ください。</p>
+          </article>
+          <article class="panel spot-card">
+            <img src="assets/images/spot-lake.svg" alt="猪苗代湖と山並みのイラスト" loading="lazy" />
+            <h3>浜路浜のしぶき氷</h3>
+            <p>冬の<a href="#hamaji">浜路浜</a>では、波しぶきが凍り、木の枝が白い氷の彫刻のように見えることも。目安は1月上旬〜2月中旬です。</p>
+            <p><a href="#parking-note">浜路浜の駐車場は要確認</a>。路肩に車を止めず、足元が凍っていたり波が高かったりしたら、撮影は見送りましょう。</p>
+          </article>
+          <article class="panel spot-card" id="nunobiki">
+            <img src="assets/images/spot-sunflower.svg" alt="布引高原のひまわりのイラスト" loading="lazy" />
+            <h3>布引高原の風車とひまわり</h3>
+            <p>夏は風車と花畑を一緒に。<a href="https://www.kanko-koriyama.gr.jp/tourism/detail2-1-12.html">開花情報とアクセス</a>を確認しましょう。開通時の駐車場は乗用車150台、バス7台です。</p>
+            <p><strong>入口は例年12月1日〜4月27日通行止め。</strong> 雪の状況で変わるため、<a href="#winter">冬季閉鎖の案内</a>をご確認ください。</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section container" id="konan-beaches">
+        <h2>🌊 湖南七浜の歩き方</h2>
+        <p class="section-note"><strong>11月〜4月下旬はトイレ・炊事場が使えません。</strong> <a href="#toilet-parking">各浜の駐車場とトイレ一覧</a></p>
+        <p>車は指定の駐車場へ。路上駐車や浜への乗り入れを避け、<a href="https://www.pref.fukushima.lg.jp/sec/41045a/inawashiroko-riyou.html">湖の利用ルール</a>と現地の立入規制を守りましょう。松くい虫による<a href="https://www.city.koriyama.lg.jp/soshiki/120/183073.html">倒木・落木</a>にも注意してください。</p>
+        <div class="beach-grid">
+          <article class="panel beach-card" id="hamaji">
+            <h3>浜路浜｜冬のしぶき氷</h3>
+            <p>強い風に吹かれた波しぶきが枝を氷で包みます。見頃は1月上旬〜2月中旬が目安。天候次第で氷がない日もあります。<a href="#parking-note">駐車場は事前確認が必要</a>。水際や氷の上に踏み込まないでください。</p>
+            <dl><dt>駐車場</dt><dd>公式案内に相違あり</dd><dt>トイレ</dt><dd>設置情報なし。冬は利用を見込めません</dd></dl>
+          </article>
+          <article class="panel beach-card" id="yokosawa">
+            <h3>横沢浜｜朝の湖面</h3>
+            <p>朝の静かな水面を眺めたいときに。駐車スペースが少なく、霧で見通しが悪いときは無理をせずに。</p>
+            <dl><dt>駐車場</dt><dd>通常10台・冬季利用未確認</dd><dt>トイレ</dt><dd>2か所（11月〜4月下旬は使用不可）</dd></dl>
+          </article>
+          <article class="panel beach-card" id="tate">
+            <h3>舘浜｜磐梯山を正面に</h3>
+            <p>広い浜から対岸の山並みを見渡せます。イベント等で利用範囲が変わる場合は現地の掲示に従ってください。</p>
+            <dl><dt>駐車場</dt><dd>通常300台・冬季利用未確認</dd><dt>トイレ</dt><dd>3か所（11月〜4月下旬は使用不可）</dd></dl>
+          </article>
+          <article class="panel beach-card" id="funatsu">
+            <h3>舟津浜｜夏の湖畔</h3>
+            <p>湖水浴やキャンプを計画するなら、開設期間や予約の要否を事前に確認しましょう。隣の舟津公園とは別の浜です。</p>
+            <dl><dt>駐車場</dt><dd>通常140台・冬季利用未確認</dd><dt>トイレ</dt><dd>1か所（11月〜4月下旬は使用不可）</dd></dl>
+          </article>
+          <article class="panel beach-card" id="funatsu-park">
+            <h3>舟津公園｜春の桜</h3>
+            <p>例年5月上旬が桜の見頃。花の向こうに湖と磐梯山が重なります。花見の時期は混み合います。満車時は路上で待たないでください。</p>
+            <dl><dt>駐車場</dt><dd>通常130台・冬季利用未確認</dd><dt>トイレ</dt><dd>2か所（11月〜4月下旬は使用不可）</dd></dl>
+          </article>
+          <article class="panel beach-card" id="seishohama">
+            <h3>青松浜｜松並木と冬の白鳥</h3>
+            <p>10月下旬〜3月中旬は<a href="#swan">白鳥観察</a>の季節。飛来状況は日によって変わります。餌を与えず、離れた場所から静かに観察してください。</p>
+            <dl><dt>駐車場</dt><dd>通常30台・冬季利用未確認</dd><dt>トイレ</dt><dd>1か所（11月〜4月下旬は使用不可）</dd></dl>
+          </article>
+          <article class="panel beach-card" id="akiyama">
+            <h3>秋山浜｜空の広い浜辺</h3>
+            <p>湖面を広く見渡せる浜です。風が強い日は波が届く水際を避けてください。</p>
+            <dl><dt>駐車場</dt><dd>通常250台・冬季利用未確認</dd><dt>トイレ</dt><dd>1か所（11月〜4月下旬は使用不可）</dd></dl>
+          </article>
+          <article class="panel beach-card driving">
+            <h3>湖畔を車で回る前に</h3>
+            <p>冬は県道湖南湊線の会津若松市側に<a href="https://www.bousai.pref.fukushima.lg.jp/data/damage/pdf/216.pdf#page=6">通行止めとなる区間（県資料・PDF）</a>があります。湖岸を一周できるとは限りません。</p>
+            <p><a href="https://www.pref.fukushima.lg.jp/sec/41035c/dourokisei.html">福島県の道路規制情報</a>で往復の経路を確認し、道が塞がれていたら引き返してください。</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="categories" class="section container">
+        <h2>⭐ 湖南町の観光案内</h2>
+        <div class="category-grid">
+          <a class="category-card" href="#where">📍 湖南町の地図</a>
+          <a class="category-card" href="#indoor">🏠 立ち寄り先</a>
+          <a class="category-card" href="#courses">🚗 モデルコース</a>
+          <a class="category-card" href="#news">📣 出発前の確認先</a>
+          <a class="category-card" href="#photo-spots">📷 撮影スポット</a>
+          <a class="category-card" href="#landmarks">⛩ 観光名所</a>
+          <a class="category-card" href="#konan-beaches">🌊 湖南七浜</a>
+          <a class="category-card" href="#eat">🍽 食べる</a>
+          <a class="category-card" href="#shopping">👜 買う</a>
+          <a class="category-card" href="#toilet-parking">🚻 トイレ・駐車場</a>
+          <a class="category-card" href="#events">📅 季節の見どころ</a>
+          <a class="category-card" href="#stay-onsen">♨ 泊まる・温泉</a>
         </div>
       </section>
 
       <section class="section container info-grid" id="where">
         <article class="panel about">
           <h2>📍 湖南町はどこ？</h2>
-          <p>
-            福島県郡山市の西側、猪苗代湖の南岸にある町です。湖越しに磐梯山を望む自然に囲まれ、湖南七浜や布引高原など、四季を通じて楽しめるスポットが点在しています。
-          </p>
-          <div class="facts">
-            <div class="fact">🚗 郡山市街から車で約40分</div>
-            <div class="fact">♨ 磐梯熱海温泉から車で約15分</div>
-            <div class="fact">🗻 湖畔沿いの観光拠点が充実</div>
-          </div>
+          <p>福島県郡山市の西側、猪苗代湖の南岸にある町です。湖の向こうに磐梯山が見え、福良にはかつての白河街道の面影が残ります。</p>
         </article>
         <article class="panel map">
           <h3>地図で見る湖南町</h3>
-          <p>湖南町の場所と周辺スポットを地図で確認できます。</p>
+          <p>郡山駅から湖南七浜まで車で約55分が目安です。冬は積雪や通行規制で時間がかかります。地図の案内よりも現地の規制を優先してください。</p>
           <a class="ghost-btn" href="https://www.google.com/maps/search/?api=1&amp;query=福島県郡山市湖南町">Google マップで湖南町を見る</a>
         </article>
-      </section>
-
-      <section id="categories" class="section container">
-        <h2>⭐ おすすめカテゴリ</h2>
-        <div class="category-grid">
-          <article class="category-card"><h3>📷 映えスポット</h3><p>湖・山・空がそろう写真映えエリア</p></article>
-          <article class="category-card"><h3>⛩ 観光名所</h3><p>自然・文化・歴史にふれる定番巡り</p></article>
-          <article class="category-card"><h3>🌊 湖南七浜</h3><p>7つの浜それぞれの見どころを紹介</p></article>
-          <article class="category-card"><h3>🍽 食べる</h3><p>地元グルメやおすすめのお店</p></article>
-          <article class="category-card"><h3>👜 買う</h3><p>直売所・お土産・地域特産</p></article>
-          <article class="category-card"><h3>🚻 トイレ・駐車場</h3><p>移動前に場所と設備をチェック</p></article>
-          <article class="category-card"><h3>📅 季節の行事</h3><p>四季のイベント・体験情報</p></article>
-          <article class="category-card"><h3>♨ 泊まる・温泉</h3><p>宿泊・日帰り入浴の計画に</p></article>
-        </div>
-      </section>
-
-      <section class="section container" id="photo-spots">
-        <h2>📷 映えスポット（詳細）</h2>
-        <div class="spot-grid">
-          <article class="panel spot-card">
-            <img data-image-key="sunflower" alt="布引高原のひまわり" />
-            <h3>布引高原（風車とひまわり）</h3>
-            <p>高原から見渡す風車群と季節の花畑。夕景も人気です。</p>
-            <ul>
-              <li>おすすめ季節：夏〜秋</li>
-              <li>アクセス：車推奨</li>
-              <li>注意点：天候急変に注意</li>
-            </ul>
-          </article>
-          <article class="panel spot-card">
-            <img data-image-key="lakeMountain" alt="湖越しの磐梯山" />
-            <h3>湖越しの磐梯山ビューポイント</h3>
-            <p>猪苗代湖と山並みの定番構図。朝・夕の光で表情が変わります。</p>
-            <ul>
-              <li>おすすめ季節：通年</li>
-              <li>撮影時間：早朝/夕方</li>
-              <li>注意点：路肩駐車は避ける</li>
-            </ul>
-          </article>
-          <article class="panel spot-card">
-            <img data-image-key="swan" alt="白鳥と湖" />
-            <h3>白鳥飛来地（冬季）</h3>
-            <p>冬に白鳥が見られる人気エリア。望遠レンズがあると便利です。</p>
-            <ul>
-              <li>おすすめ季節：冬</li>
-              <li>マナー：餌やりルール要確認</li>
-              <li>注意点：足元凍結に注意</li>
-            </ul>
-          </article>
-        </div>
       </section>
 
       <section class="section container" id="landmarks">
         <h2>⛩ 観光名所</h2>
         <div class="simple-grid">
-          <article class="panel"><h3>布引高原</h3><p>風車群と季節の花々が楽しめる高原エリア。</p></article>
-          <article class="panel"><h3>湖南七浜</h3><p>湖岸沿いに続く個性ある7つの浜。</p></article>
-          <article class="panel"><h3>湖畔の田園風景</h3><p>猪苗代湖と田園が重なる湖南町ならではの眺め。</p></article>
-        </div>
-      </section>
-
-      <section class="section container" id="konan-beaches">
-        <h2>🌊 湖南七浜（詳細ガイド）</h2>
-        <p class="section-note">名称は郡山市観光協会の案内をもとに掲載しています。設備・運用は時期により変更があるため、訪問前に最新情報をご確認ください。</p>
-        <div class="beach-grid">
-          <article class="panel beach-card"><h3>1. 浜路浜</h3><dl><dt>見どころ</dt><dd>しぶき氷でも知られる湖畔景観</dd><dt>おすすめ季節</dt><dd>冬・春</dd><dt>駐車場</dt><dd>なし（要確認）</dd><dt>トイレ</dt><dd>要確認</dd><dt>注意点</dt><dd>冬季は路面凍結に注意</dd></dl></article>
-          <article class="panel beach-card"><h3>2. 横沢浜</h3><dl><dt>見どころ</dt><dd>静かな湖面と朝の景色</dd><dt>おすすめ季節</dt><dd>春・夏</dd><dt>駐車場</dt><dd>あり（約10台・要確認）</dd><dt>トイレ</dt><dd>あり（2・要確認）</dd><dt>注意点</dt><dd>早朝は霧が出る場合あり</dd></dl></article>
-          <article class="panel beach-card"><h3>3. 舘浜</h3><dl><dt>見どころ</dt><dd>広い浜と磐梯山の眺望</dd><dt>おすすめ季節</dt><dd>夏・秋</dd><dt>駐車場</dt><dd>あり（約300台・要確認）</dd><dt>トイレ</dt><dd>あり（3・要確認）</dd><dt>注意点</dt><dd>イベント時は利用制限の可能性</dd></dl></article>
-          <article class="panel beach-card"><h3>4. 舟津浜</h3><dl><dt>見どころ</dt><dd>湖水浴・キャンプ拠点</dd><dt>おすすめ季節</dt><dd>夏</dd><dt>駐車場</dt><dd>あり（約140台・要確認）</dd><dt>トイレ</dt><dd>あり（1・要確認）</dd><dt>注意点</dt><dd>時期により予約・有料運用あり</dd></dl></article>
-          <article class="panel beach-card"><h3>5. 舟津公園</h3><dl><dt>見どころ</dt><dd>桜と湖、磐梯山の景観</dd><dt>おすすめ季節</dt><dd>春</dd><dt>駐車場</dt><dd>あり（約130台・要確認）</dd><dt>トイレ</dt><dd>あり（2・要確認）</dd><dt>注意点</dt><dd>花見シーズンは混雑</dd></dl></article>
-          <article class="panel beach-card"><h3>6. 青松浜</h3><dl><dt>見どころ</dt><dd>松並木と湖岸のコントラスト</dd><dt>おすすめ季節</dt><dd>春・秋</dd><dt>駐車場</dt><dd>あり（約30台・要確認）</dd><dt>トイレ</dt><dd>あり（1・要確認）</dd><dt>注意点</dt><dd>夕方は足元が暗くなる</dd></dl></article>
-          <article class="panel beach-card"><h3>7. 秋山浜</h3><dl><dt>見どころ</dt><dd>開放感のある湖畔景観</dd><dt>おすすめ季節</dt><dd>通年</dd><dt>駐車場</dt><dd>あり（約250台・要確認）</dd><dt>トイレ</dt><dd>あり（1・要確認）</dd><dt>注意点</dt><dd>強風時は水際に近づきすぎない</dd></dl></article>
-        </div>
-      </section>
-
-      <section class="section container" id="eat">
-        <h2>🍽 食べる</h2>
-        <div class="simple-grid">
-          <article class="panel"><h3>湖畔カフェ</h3><p>景色を楽しみながら軽食・スイーツ。</p></article>
-          <article class="panel"><h3>郷土料理</h3><p>地元食材を使った定食やそば。</p></article>
-          <article class="panel"><h3>休憩スポット</h3><p>ドライブ途中に立ち寄れる店舗情報（要拡充）。</p></article>
-        </div>
-      </section>
-
-      <section class="section container" id="shopping">
-        <h2>👜 買う</h2>
-        <div class="simple-grid">
-          <article class="panel"><h3>農産物直売所</h3><p>季節野菜や加工品を販売。</p></article>
-          <article class="panel"><h3>お土産</h3><p>地元銘菓や特産品をチェック。</p></article>
-          <article class="panel"><h3>クラフト</h3><p>地域の手しごと品（要確認）。</p></article>
-        </div>
-      </section>
-
-      <section class="section container" id="toilet-parking">
-        <h2>🚻 トイレ・駐車場（観光者向け一覧）</h2>
-        <p class="section-note">子連れ・高齢者の方が使いやすいよう、バリアフリーや多目的トイレの有無を一覧化しています（未確認項目あり）。</p>
-        <div class="table-wrap panel">
-          <table>
-            <thead>
-              <tr>
-                <th>エリア</th>
-                <th>駐車場</th>
-                <th>トイレ</th>
-                <th>バリアフリー</th>
-                <th>備考</th>
-              </tr>
-            </thead>
-            <tbody>
-              <tr><td>舟津浜周辺</td><td>あり（約140台・要確認）</td><td>あり（1・要確認）</td><td>要確認</td><td>時期により運用変更あり</td></tr>
-              <tr><td>舟津公園周辺</td><td>あり（約130台・要確認）</td><td>あり（2・要確認）</td><td>要確認</td><td>桜シーズンは混雑</td></tr>
-              <tr><td>舘浜周辺</td><td>あり（約300台・要確認）</td><td>あり（3・要確認）</td><td>要確認</td><td>イベント時は制限の可能性</td></tr>
-              <tr><td>横沢浜周辺</td><td>あり（約10台・要確認）</td><td>あり（2・要確認）</td><td>要確認</td><td>小規模のため満車注意</td></tr>
-            </tbody>
-          </table>
+          <article class="panel"><h3><a href="#nunobiki">布引高原</a></h3><p>夏から秋に風車を眺める高原。<a href="#winter">冬季は入口が通行止め</a>です。</p></article>
+          <article class="panel"><h3><a href="#konan-beaches">湖南七浜</a></h3><p>桜、湖水浴、冬の白鳥。季節に合わせて浜を選べます。<a href="#toilet-parking">冬の設備休止</a>にご注意ください。</p></article>
+          <article class="panel"><h3>湖畔の田園風景</h3><p>田んぼの先に湖と磐梯山が重なります。農地や農道には立ち入らず、農作業や除雪の妨げにならない場所から眺めましょう。</p></article>
         </div>
       </section>
 
       <section class="section container" id="events">
-        <h2>📅 季節の行事</h2>
-        <div class="simple-grid">
-          <article class="panel"><h3>春</h3><p>桜・新緑・湖畔散策イベント（予定）。</p></article>
-          <article class="panel"><h3>夏</h3><p>ひまわり・高原イベント（予定）。</p></article>
-          <article class="panel"><h3>冬</h3><p>白鳥観察・温泉周遊（予定）。</p></article>
-        </div>
+        <h2>📅 季節の見どころ</h2>
+        <p class="panel">春は<a href="#spring-course">舟津公園の桜</a>、夏は<a href="#summer-course">風車とひまわり</a>、秋は<a href="#autumn-course">松並木と湖</a>、冬は<a href="#winter-course">白鳥と温泉</a>。花の見頃や野鳥の飛来は年によって変わります。</p>
       </section>
 
+      <div class="section container cards-2">
+        <section class="panel" id="eat">
+          <h2>🍽 食べる</h2>
+          <p>地元の食材を楽しむなら、そばや季節の料理を。中野の<a href="#baikamo">農cafe baikamo</a>は11月〜2月に営業時間が変わる場合があります。休業日に備えて昼食の候補をもう一つ決めておくと安心です。</p>
+        </section>
+        <section class="panel" id="shopping">
+          <h2>👜 買う</h2>
+          <p>直売所では季節の野菜や加工品を探してみてください。<a href="https://www.city.koriyama.lg.jp/soshiki/144/3084.html">布引大根</a>は湖南町の特産品。入荷や直売所の冬季営業は未確認です。</p>
+        </section>
+      </div>
+
       <section class="section container" id="stay-onsen">
-        <h2>♨ 泊まる・温泉（詳細）</h2>
+        <h2>♨ 泊まる・温泉</h2>
         <div class="cards-2">
           <article class="panel">
-            <h3>湖南町内の宿泊について</h3>
-            <p>湖南町内の宿泊施設は多くないため、<strong>事前予約</strong>を推奨します。最新の営業情報は各施設へ直接ご確認ください。</p>
-            <p class="section-note">宿泊施設情報は随時更新予定（未確認情報あり）。</p>
+            <h3>湖南町内で過ごすなら</h3>
+            <p>福良の<a href="#sunny">サニー・ランド湖南</a>は日帰り入浴ができます。月曜・祝日・年末年始などの休館日にご注意ください。宿泊は希望する宿に直接、営業日と空室をご確認ください。</p>
           </article>
           <article class="panel">
-            <h3>磐梯熱海温泉エリアの活用</h3>
-            <p>湖南町観光の前後に、車で約15分の磐梯熱海温泉エリアを組み合わせると、宿泊・入浴の選択肢が広がります。</p>
+            <h3>磐梯熱海温泉に足を延ばすなら</h3>
+            <p>宿泊や日帰り入浴の受付時間は施設ごとに異なります。冬は<a href="https://www.pref.fukushima.lg.jp/sec/41035c/dourokisei.html">道路状況</a>を確認し、明るいうちに移動できる計画を立てましょう。</p>
           </article>
         </div>
-
-        <article class="panel model-course">
-          <h3>🚗 日帰りモデルコース：湖南町 + 磐梯熱海温泉</h3>
-          <ol>
-            <li>午前：湖南七浜で湖畔散策</li>
-            <li>昼：湖南エリアで地元ランチ</li>
-            <li>午後：布引高原で景観スポット巡り</li>
-            <li>夕方：磐梯熱海温泉で日帰り入浴</li>
-          </ol>
-        </article>
       </section>
 
       <section class="section container" id="news">
-        <h2>📣 お知らせ</h2>
-        <ul class="news-list panel">
-          <li><time datetime="2026-04-15">2026.04.15（サンプル）</time> 湖南七浜ページの仮データを更新しました</li>
-          <li><time datetime="2026-04-08">2026.04.08（サンプル）</time> トイレ・駐車場情報の表示形式を改善しました</li>
-          <li><time datetime="2026-04-01">2026.04.01（サンプル）</time> 泊まる・温泉の案内文を追加しました</li>
-        </ul>
+        <h2>📣 出発前の確認先</h2>
+        <div class="panel">
+          <p>道路や施設の状況はリアルタイム表示ではありません。<time datetime="2026-12-14">2026年12月14日</time>に確認した公式情報を掲載しています。</p>
+          <ul>
+            <li><a href="https://konanmachi.com/郡山布引風の高原情報/">布引高原の閉鎖・再開通のお知らせ</a>（湖南町商工会）</li>
+            <li><a href="https://www.kanko-koriyama.gr.jp/tourism/detail2-1-9.html">湖南七浜の利用案内</a>（郡山市観光協会）</li>
+            <li><a href="https://www.pref.fukushima.lg.jp/sec/41035c/dourokisei.html">当日の道路規制とライブカメラ</a>（福島県）</li>
+            <li>郡山市湖南町観光協会　<a href="tel:0249832117">024-983-2117</a></li>
+          </ul>
+          <a href="#top">ページの先頭に戻る</a>
+        </div>
       </section>
     </main>
-
     <script src="script.js"></script>
   </body>
 </html>
